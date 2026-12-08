@@ -14,7 +14,7 @@ OC.L10N.register(
     "Filter list" : "Filtere Liste",
     "'{accountName}' deleted" : "'{accountName}' gelöscht",
     "Rename account" : "Konto umbenennen",
-    "Account name" : "Konto Name",
+    "Account name" : "Kontoname",
     "Delete account" : "Konto löschen",
     "Are you sure?" : "Sind Sie sicher?",
     "All transactions of this account will be deleted!" : "Alle Transaktionen dieses Kontos werden gelöscht!",
