@@ -6,7 +6,7 @@ OC.L10N.register(
     "Manage your finances." : "Verwalte deine Finanzen.",
     "Finance manager for Nextcloud." : "Finanzmanager für Nextcloud.",
     "yr" : "J.",
-    "mo" : "Mo",
+    "mo" : "M.",
     "Name" : "Name",
     "Description" : "Beschreibung",
     "Import transactions" : "Transaktionen importieren",
