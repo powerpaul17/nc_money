@@ -26,7 +26,7 @@ OC.L10N.register(
     "New Account" : "Nieuwe rekening",
     "Add account" : "Rekening toevoegen",
     "New book" : "Nieuw boek",
-    "Show inverted income/liabilities account balances" : "Saldi van inkomsten- en schuldenrekeningen omgekeerd tonen",
+    "Show inverted income/liabilities account balances" : "Saldi van inkomsten- en schuldenrekeningen omgekeerd weergeven",
     "Aggregate accounts" : "Rekeningen optellen",
     "Monthly" : "Maandelijks",
     "Yearly" : "Jaarlijks",
