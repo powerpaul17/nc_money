@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Name" : "ชื่อ",
     "Description" : "รายละเอียด",
+    "Overview" : "ภาพรวม",
     "Account name" : "ชื่อบัญชี",
     "Delete account" : "ลบบัญชี",
     "Are you sure?" : "คุณแน่ใจหรือไม่?",
@@ -14,9 +15,13 @@ OC.L10N.register(
     "Yearly" : "ทุก ๆ ปี",
     "No name" : "ไม่มีชื่อ",
     "Date" : "วันที่",
+    "Value" : "ค่า",
+    "Decimals" : "ตำแหน่งทศนิยม",
     "Comment" : "ความคิดเห็น",
     "Import" : "นำเข้า",
+    "Properties" : "คุณสมบัติ",
     "Liabilities" : "หนี้สิน",
+    "Books" : "หนังสือ",
     "Settings saved" : "บันทึกการตั้งค่าแล้ว",
     "Income" : "รายได้",
     "Expenses" : "รายจ่าย"

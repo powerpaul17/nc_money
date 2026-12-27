@@ -3,7 +3,7 @@ OC.L10N.register(
     {
     "Financial Overview" : "Resum financer",
     "Money" : "Diners",
-    "Manage your finances." : "Gestiona les teves finançes.",
+    "Manage your finances." : "Gestioneu les vostres finances.",
     "Finance manager for Nextcloud." : "Gestor de finances per al Nextcloud.",
     "yr" : "any",
     "mo" : "mes",
