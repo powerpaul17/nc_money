@@ -70,7 +70,7 @@ OC.L10N.register(
     "Assets" : "Tillgångar",
     "Liabilities" : "Skulder",
     "No books available" : "Inga böcker tillgängliga",
-    "Go ahead and create one..." : "Skapa en bok …",
+    "Go ahead and create one..." : "Skapa en nu…",
     "Books" : "Böcker",
     "Settings saved" : "Inställningar sparade",
     "Income" : "Inkomster",
