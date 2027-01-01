@@ -70,7 +70,7 @@ OC.L10N.register(
     "Assets" : "Vermögenswerte",
     "Liabilities" : "Verbindlichkeiten",
     "No books available" : "Keine Bücher verfügbar",
-    "Go ahead and create one..." : "Fortfahren und eines erstellen…",
+    "Go ahead and create one..." : "Fortfahren und eines erstellen …",
     "Books" : "Bücher",
     "Settings saved" : "Einstellungen gespeichert",
     "Income" : "Einkommen",
